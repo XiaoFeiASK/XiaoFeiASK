@@ -18,6 +18,7 @@
 | --- | --- | --- |
 | [Apache Dubbo-Go](https://github.com/apache/dubbo-go) | Go RPC / microservices | Go implementation of Apache Dubbo for building RPC and microservice systems |
 | [Apache Seata-Go](https://github.com/apache/incubator-seata-go) | Distributed transactions | Go implementation of Seata for distributed transaction coordination |
+| [AI Vision](https://github.com/antgroup/ai-vision) | AI Agent observability / diagnostics | An open-source, self-hosted platform for tracing agent sessions, model usage, and memory with OpenTelemetry |
 | [CubeSandbox🐧](https://github.com/TencentCloud/CubeSandbox) | AI Agent sandbox / secure runtime | A lightweight AI agent sandbox service built on RustVMM/KVM |
 ##  🚀 Tech Learning
 
